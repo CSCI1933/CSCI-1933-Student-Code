@@ -1,19 +1,20 @@
+
 public class BinaryTree {
 
     // Milestone 1: Find the minimum value in the BST
-    public static int minValue(int[] arr) {
+    public static int minValue(Integer[] arr) {
         // TODO complete this method
         return 0;
     }
 
-    // Milestone 2: Check whether the tree is complete
+    // Milestone 2: Check completeness
     public static boolean isComplete(Integer[] arr) {
         // TODO complete this method
         return false;
     }
 
     // Milestone 3: Check whether the array represents a valid BST
-    public static boolean isValid(int[] arr) {
+    public static boolean isValid(Integer[] arr) {
         // TODO complete this method
         return false;
     }
@@ -21,10 +22,10 @@ public class BinaryTree {
     public static void main(String[] args) {
 
         // Milestone 1
-        int[] arr1 = {7, 4, 10, 3, 6, 8, 15};
-        int[] arr2 = {20, 12, 32, 5, 18, 25, 38};
-        int[] arr3 = {11, 3, 33, 2, 8, 10, 44};
-        int[] arr4 = {
+        Integer[] arr1 = {7, 4, 10, 3, 6, 8, 15};
+        Integer[] arr2 = {20, 12, 32, 5, 18, 25, 38};
+        Integer[] arr3 = {11, 3, 33, 2, 8, 10, 44};
+        Integer[] arr4 = {
             55, 44, 77, 33, 48, 54, 95,
             22, 34, 45, 57, 53, 70, 85, 98
         };
@@ -32,7 +33,7 @@ public class BinaryTree {
         // Milestone 1 tests
         // TODO add tests for minValue()
 
-        // Milestone 2 tests
+        // Milestone 2
         Integer[] complete = {20, 10, 30, 5, 15, 25};
         Integer[] incomplete = {20, 10, 30, null, 15, 25};
 
