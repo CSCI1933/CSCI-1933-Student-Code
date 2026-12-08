@@ -1,4 +1,4 @@
-# CSCI 1933 Lab 12: Binary Search Trees and Hash Tables
+# CSCI 1933 Lab 13: Binary Search Trees and Hash Tables
 
 Last lab, you worked with the binary tree data structure. Today, you will be working with binary search trees, which are binary trees with a special property. In addition, you will work with the array implementation of trees instead of the linked list implementation. In the last portion of this lab, you will be dealing with hash tables!
 
